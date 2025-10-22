@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 100%;
+}
+
+form{
+    width: 96%;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+form fieldset{
+    padding: 0 100px;
+    border: 5px solid #555353;
+}
+form legend{
+    font-size: 20px;
+    color: rgb(65, 64, 64);
+}
+
+form input[type=text]{
+    display: inline-block;
+    margin-top: 30px;
+    max-width: 80%;
+    padding: 10px 30px;
+}
+
+form input[type=text]:focus{
+    outline: 0;
+}
