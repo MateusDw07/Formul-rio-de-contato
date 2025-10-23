@@ -27,9 +27,10 @@ form input[type=text]{
     margin-top: 30px;
     max-width: 80%;
     padding: 10px 30px;
+    border: 2px solid #555353;;
 }
 
-form input[type=text]:focus{
+form input[type=text]:focus, form select:focus{
     outline: 0;
 }
 
@@ -38,13 +39,33 @@ form select{
     margin-top: 30px;
     padding: 10px 30px;
     display: inline-block;
+    border: 2px solid #555353;;
 }
 form h2{
     margin-top: 20px;
+    color: rgb(39, 38, 38);
 }
 
-.radio-input{
+.input{
     display: inline-block;
     text-align: left;
     margin-top: 20px;
+}
+
+.input span{
+    margin-left: 13px;
+    font-size: 16px;
+    color: rgb(65, 64, 64);
+}
+
+form input  [type=submit]{
+    margin-top: 30px;
+    border: 0;
+    width: 140px;
+    height: 40px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid rgb(130, 130 130);
+    color: wheat;
+    background-color: rgb(140, 140, 140);
 }
