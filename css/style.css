@@ -30,7 +30,7 @@ form input[type=text]{
     border: 2px solid #555353;;
 }
 
-form input[type=text]:focus, form select:focus{
+form input[type=text]:focus, form select:focus, form textarea:focus{
     outline: 0;
 }
 
@@ -58,6 +58,15 @@ form h2{
     color: rgb(65, 64, 64);
 }
 
+form textarea{
+    border: 2px solid #555353;;
+    margin-top: 30px;
+    max-width: 80%;
+    height: 140px;
+    padding: 10px 30px;
+    resize: none;
+
+}
 form input  [type=submit]{
     margin-top: 30px;
     border: 0;
